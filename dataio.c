@@ -11,10 +11,10 @@
 
 void AdcInit(void)
 /*
-Ashish
+
 The a/d converter will be initialized with external reference AVCC.
 The prescaler is set to 16 to enable a conversion with 62.5 kHz.
-Single mode conversion requires to start each conversion separately.Ashish
+Single mode conversion requires to start each conversion separately.
 */
 {
   uint16_t dummy;
